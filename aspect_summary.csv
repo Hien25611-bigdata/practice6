@@ -1,0 +1,12 @@
+aspect,total_sentences,negative_sentences,negative_rate,avg_rating,priority_score,priority_level
+Billing and refund issues,198,119,0.601010101010101,1.9696969696969697,9.64039293146946,P1 — Điều tra ưu tiên cao
+Subscription cancellation,2710,1116,0.4118081180811808,3.038007380073801,6.387018141408122,P2 — Cần theo dõi chặt chẽ
+Delivery delay or missing issue,695,303,0.43597122302158275,2.884892086330935,6.035638304869425,P2 — Cần theo dõi chặt chẽ
+Auto-renewal policies,799,258,0.32290362953692114,3.276595744680851,3.719942904290052,P3 — Ưu tiên bình thường
+Content quality and editorial value,4051,1160,0.28634904961737845,3.6632930140705997,3.1796139207044374,P3 — Ưu tiên bình thường
+Customer service responsiveness,134,53,0.39552238805970147,3.5597014925373136,2.794389380076113,P3 — Ưu tiên bình thường
+Account management and settings,7,3,0.42857142857142855,2.857142857142857,1.9096912117467877,P3 — Ưu tiên bình thường
+Physical magazine condition,8176,1517,0.18554305283757339,3.8983610567514675,1.8414691646215273,P3 — Ưu tiên bình thường
+Other,15349,2741,0.17857840901687405,3.9679457945143004,1.7764689219024756,P3 — Ưu tiên bình thường
+Pricing and value for money,502,93,0.1852589641434263,4.083665338645418,1.05600247407528,P3 — Ưu tiên bình thường
+Digital access and app experience,157,27,0.17197452229299362,3.878980891719745,0.9760011195969066,P3 — Ưu tiên bình thường
